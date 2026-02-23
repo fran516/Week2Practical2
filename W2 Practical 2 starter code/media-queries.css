@@ -1,0 +1,46 @@
+@media screen and (max-width:768px) {
+    body {
+        background-color: white;
+    }
+
+    #date {
+        text-align: left;
+    }
+
+    main {
+        width: 100%;
+        padding: 0;
+    }
+
+    aside {
+        width: 100%;
+        display: inline-block;
+        padding: 0;
+    }
+
+    #most-shared-section {
+        display: inline-block;
+    }
+
+    #most-read-section {
+        display: inline-block;
+    }
+
+    #most-watched-section {
+        display: inline-block;
+    }
+}
+
+@media screen and (max-width:425px) {
+    #most-shared-section {
+        display: block;
+    }
+
+    #most-read-section {
+        display: block;
+    }
+
+    #most-watched-section {
+        display: block;
+    }
+}
